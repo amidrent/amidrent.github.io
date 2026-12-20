@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.amidrent.fpmi",
+      "sha256_cert_fingerprints": [
+        "07:19:2C:47:A6:3F:7D:02:AB:C4:39:62:D3:37:B2:3D:2B:0B:7A:49:93:BD:A6:42:05:85:3A:AE:E5:D7:19:E7"
+      ]
+    }
+  }
+]
